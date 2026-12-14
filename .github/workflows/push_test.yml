@@ -1,0 +1,11 @@
+name : test_workflow
+on : push 
+
+jobs: 
+    checkout_test:
+        runs-on: ubuntu-latest
+        steps:
+            - name: welcome
+              uses: actions/checkout@v7
+            - name: dipslay file
+              run: ls
